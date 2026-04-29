@@ -1,0 +1,59 @@
+{
+  "name": "K_code_app_RN_clean",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "lint": "eslint .",
+    "start": "react-native start",
+    "test": "jest",
+    "web": "vite",
+    "web:build": "vite build",
+    "web:3001": "vite --host 0.0.0.0 --port 3001 --strictPort",
+    "web:3002": "vite --host 0.0.0.0 --port 3002 --strictPort",
+    "web:preview:3101": "vite preview --host 127.0.0.1 --port 3101 --strictPort",
+    "web:preview:3102": "vite preview --host 127.0.0.1 --port 3102 --strictPort"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/native-stack": "^6.9.26",
+    "@react-navigation/stack": "^6.4.1",
+    "@supabase/supabase-js": "2.39.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "install": "^0.13.0",
+    "js-sha256": "^0.11.1",
+    "react": "18.2.0",
+    "react-dom": "^18.2.0",
+    "react-native": "0.72.6",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-screens": "^3.29.0",
+    "react-native-web": "^0.19.13",
+    "vite": "^5.4.19"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "11.3.7",
+    "@react-native-community/cli-platform-android": "11.3.7",
+    "@react-native-community/cli-platform-ios": "11.3.7",
+    "@react-native/babel-preset": "0.84.1",
+    "@react-native/eslint-config": "0.84.1",
+    "@react-native/metro-config": "0.84.1",
+    "@react-native/typescript-config": "0.84.1",
+    "@types/jest": "^29.5.13",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.7",
+    "@types/react-test-renderer": "^18.1.0",
+    "eslint": "^8.19.0",
+    "jest": "^29.6.3",
+    "prettier": "2.8.8",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">= 22.11.0"
+  }
+}

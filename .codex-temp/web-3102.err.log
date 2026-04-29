@@ -1,0 +1,23 @@
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+X [ERROR] Expected "from" but found "{"
+
+    node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12:
+      13 │ import type {HostComponent} from '../../Libraries/Renderer/shims/R...
+         │             ^
+         ╵             from
+
+F:\K_code_app_RN_clean\node_modules\esbuild\lib\main.js:1472
+  let error = new Error(text);
+              ^
+
+Error: Build failed with 1 error:
+node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12: ERROR: Expected "from" but found "{"
+    at failureErrorWithLog (F:\K_code_app_RN_clean\node_modules\esbuild\lib\main.js:1472:15)
+    at F:\K_code_app_RN_clean\node_modules\esbuild\lib\main.js:945:25
+    at F:\K_code_app_RN_clean\node_modules\esbuild\lib\main.js:1353:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+Node.js v24.13.1

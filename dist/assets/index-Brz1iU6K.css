@@ -1,0 +1,1 @@
+html,body,#root{margin:0;min-height:100%;height:100%}body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;background:#f4f7fb}#root{min-height:100vh;height:100vh}#root>div,#root>div>div{min-height:100vh!important}#root *{visibility:visible!important;opacity:1!important}#root div,#root span,#root p,#root button{color:#18181b!important}
